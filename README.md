@@ -8,6 +8,10 @@
   Lossless right-click image-to-PDF combiner for Windows — single standalone executable.
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="RC2PDF Screenshot" width="392" />
+</p>
+
 ---
 
 ## Features
