@@ -1,0 +1,7 @@
+build/
+tests/tmp/
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exe
